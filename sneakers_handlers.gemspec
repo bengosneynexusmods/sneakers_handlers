@@ -22,7 +22,10 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
   spec.required_ruby_version = ">= 2.7"
 
-  spec.add_dependency "sneakers", "~> 2.0"
+  # kicks is the sneakers project republished under a new gem name (same lib/sneakers
+  # namespace), used here because sneakers itself is unmaintained and pins rake ~> 12.3,
+  # which blocks upgrading to a ruby-3.4-compatible google-protobuf.
+  spec.add_dependency "kicks", "~> 3.0"
   spec.add_development_dependency "bundler", "~> 2.0"
   spec.add_development_dependency "rake", "~> 10.0"
   spec.add_development_dependency "minitest", "~> 5.0"
